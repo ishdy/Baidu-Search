@@ -55,6 +55,9 @@
 **** 
 # Baidu-search 更新日志
 <br>
+v1.72<br>
+优化深色样式<br>
+<br>
 v1.71<br>
 1. 修 Bug<br>
 删重复的 `==/UserScript==` 闭合标记、删重复的深色模式分页规则<br>
